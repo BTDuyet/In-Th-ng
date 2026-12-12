@@ -1,0 +1,111 @@
+{
+  "_comment": "Quy chuẩn thông số thiết kế tự động bản in thùng carton (Ojitex - KDDI Standard)",
+  "version": "2.0.0",
+  "port_code_margin": {
+    "_description": "Khoảng cách đặt mã cảng (Port Code) so với mép trên và mép phải thùng",
+    "top_mm": 30.0,
+    "right_mm": 25.0
+  },
+  "tiers": [
+    {
+      "tier_id": 1,
+      "name": "Tier 1 (Thùng nhỏ / thấp)",
+      "min_height_mm": 72.0,
+      "max_height_mm": 142.0,
+      "cluster_height_mm": 50.0,
+      "letter_height_mm": 6.0,
+      "m3_pt": 24.0,
+      "min_length_mm": 216.0,
+      "min_width_mm": 161.0
+    },
+    {
+      "tier_id": 2,
+      "name": "Tier 2 (Thùng tiêu chuẩn)",
+      "min_height_mm": 142.0,
+      "max_height_mm": 327.0,
+      "cluster_height_mm": 75.0,
+      "letter_height_mm": 10.0,
+      "m3_pt": 32.0,
+      "min_length_mm": 246.0,
+      "min_width_mm": 236.0
+    },
+    {
+      "tier_id": 3,
+      "name": "Tier 3 (Thùng cao / lớn)",
+      "min_height_mm": 327.0,
+      "max_height_mm": 9999.0,
+      "cluster_height_mm": 100.0,
+      "letter_height_mm": 12.5,
+      "m3_pt": 39.0,
+      "min_length_mm": 296.0,
+      "min_width_mm": 286.0
+    }
+  ],
+  "flute_rules": {
+    "_description": "Quy tắc sóng giấy: H <= 110mm -> sóng đơn CF; H > 110mm -> sóng đôi CBF",
+    "threshold_height_mm": 110.0,
+    "low_height_flute": "CF",
+    "high_height_flute": "CBF",
+    "materials": {
+      "CF": {
+        "code": "CF",
+        "description": "Sóng đơn 1 lớp",
+        "spec": "C250/S185/C250 (CF)"
+      },
+      "CBF": {
+        "code": "CBF",
+        "description": "Sóng đôi 2 lớp",
+        "spec": "C150/S115*3/C150 (CBF)"
+      }
+    }
+  },
+  "asort_square_rules": {
+    "_description": "Quy tắc ô vuông Asort 110x110mm: kích hoạt khi H >= 142mm VÀ W >= 286mm (áp dụng Tier 2 & Tier 3)",
+    "square_width_mm": 110.0,
+    "square_height_mm": 110.0,
+    "min_height_mm": 142.0,
+    "min_width_mm": 286.0,
+    "allowed_tiers": [2, 3],
+    "margin_left_with_square_mm": 10.0,
+    "margin_left_no_square_mm": 25.0
+  },
+  "shipping_label_clearance": {
+    "_description": "Lề phải vùng chừa dán tem nhãn barcode vận chuyển: H <= 122mm -> 100mm; H > 122mm (hoặc có ô vuông) -> Mặt 2 = 80mm, Mặt 4 = 77mm",
+    "threshold_height_mm": 122.0,
+    "low_height_clearance_mm": 100.0,
+    "standard_clearance_face2_mm": 80.0,
+    "standard_clearance_face4_mm": 77.0
+  },
+  "carton_allowance": {
+    "_description": "Độ bù kích thước trải phẳng bản vẽ kỹ thuật thùng carton (mm)",
+    "glue_flap": 32.0,
+    "face1_add": 8.0,
+    "face2_add": 8.0,
+    "face3_add": 8.0,
+    "face4_add": 5.0,
+    "height_add": 16.0,
+    "flap_add": 2.0
+  },
+  "text_scaling": {
+    "_description": "Tỷ lệ co chữ ngang tối thiểu khi giải bài toán va chạm không gian (Collision Resolution)",
+    "min_text_scale": 0.60,
+    "step": 0.05
+  },
+  "m3_layout_rules": {
+    "_description": "Thuật toán ưu tiên 3 cấp định vị khối M3 trên Mặt 2 và Mặt 4",
+    "min_spacing_between_m3_and_item_mm": 8.0,
+    "min_bottom_clearance_mm": 30.0,
+    "cases": {
+      "CASE_1": "Ngang dòng với tên hàng (cách lề trái 25mm, tên hàng cách lề phải 80/77mm, khoảng cách hở >= 8mm, co chữ >= 60%)",
+      "CASE_2": "Đẩy lên hàng phía trên tên hàng (ngang hàng [XX PCS], căn lề trái với tên hàng, cách PCS >= 1 ký tự)",
+      "CASE_3": "Đẩy xuống dưới dòng tên hàng (Solid) hoặc dưới khung size (Asort)"
+    }
+  },
+  "defaults": {
+    "customer_tag": "MAY SAKURAI-TAKE",
+    "fallback_customer_tag": "MAY SAKURAI",
+    "made_in_text": "MADE IN VIETNAM",
+    "unit_qty_text": "PCS",
+    "designer": "Senior Packaging Engineer"
+  }
+}

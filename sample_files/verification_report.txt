@@ -1,0 +1,92 @@
+=== SOLID PDF: 2310104-A-11386C-S52-Y95-474X454X268MM-MAY SAKURAI-TAKE.pdf ===
+Page Rect: Rect(0.0, 0.0, 1190.551025390625, 841.8897705078125)
+Total Text Blocks: 78
+Sample Text Blocks:
+   CUSTOMER | 231 | SAKURAI HOẰNG HÓA
+   ITEM | 2310104 | UNIQLO(0726-485843-003)-002
+   COLOR   1 | BLA-025
+   COLOR   2 | BLA-025
+   COLOR   3
+   COLOR   4
+   PLATE NO.
+   A-11386C-S52-Y95
+   QUANTITY
+   419 PCS
+   DATE | 21.07.2026
+   SPECIAL
+   MENTION.
+   Nội dung chính bản (A)
+   căn giữa trên dưới
+   32 | 474 | 454 | 474 | 451
+   229
+   268
+   229
+   8465/FR
+   PO NO. P0726-485843-003
+   GROSS WEIGHT : 7.56 KGS
+   NET WEIGHT       : 6.41 KGS
+   MEASUREMENT  : 48 CM X 46 CM X 28 CM
+   MADE IN VIETNAM
+Saved generated_solid_preview.png (2481x1754)
+
+=== SOLID TIF: 2310104-A-11386C-S52-Y95-474X454X268MM-MAY SAKURAI-TAKE.tif ===
+Size: (11132, 3071)
+Mode: CMYK
+Format: TIFF
+DPI: (150.0, 150.0)
+Compression: tiff_lzw
+
+=== ASORT PDF: 2310048-DPS-454X224X268MM-MAY SAKURAI-TAKE.pdf ===
+Total Text Blocks: 81
+Asort Table Blocks:
+   CUSTOMER | 231 | SAKURAI HOẰNG HÓA
+   ITEM | 2310048 | UNIQLO(0726-485843-003)-002
+   COLOR   1 | BLA-025
+   COLOR   2 | BLA-025
+   COLOR   3
+   COLOR   4
+   PLATE NO.
+   DPS
+   12 PCS
+   SPECIAL
+   MENTION.
+   GROSS WEIGHT : 3.91 KGS
+   NET WEIGHT       : 3.36 KGS
+   MEASUREMENT  : 46 CM X 23 CM X 28 CM
+   MADE IN VIETNAM
+   0.03 M3 (D)
+   W's HEATTECH Ultra Warm crew neck T-shirt/L | 12 PCS
+   GROSS WEIGHT : 3.91 KGS
+   NET WEIGHT       : 3.36 KGS
+   MEASUREMENT  : 46 CM X 23 CM X 28 CM
+   MADE IN VIETNAM
+   0.03 M3 (D)
+   W's HEATTECH Ultra Warm crew neck T-shirt/L | 12 PCS
+   S52
+   NỘI DUNG MẶT 1 & 3 (MAIN SHIPPING MARKS)
+   GROSS WEIGHT : 3.91 KGS
+   NET WEIGHT : 3.36 KGS
+   MEASUREMENT : 46CM X 23CM X 28CM
+   MADE IN VIETNAM
+   KEEP DRY | THIS WAY UP
+   NỘI DUNG MẶT 2 & 4 (SIDE MARKS)
+   271-485843(64-34)   I019   12 PCS
+   W's HEATTECH Ultra Warm crew neck T-shirt/L
+   0.030 M3 | D
+   SIZE | PCS
+   XS | 3
+   S | 5
+   M | 4
+   NEW PLATE (Bản in mới)
+   Mặt 1 | Mặt 2 | Mặt 3 | Mặt 4
+   PO: P0726-485843-003 | GW: 3.91 KGS | NW: 3.36 KGS | DIM: 46CM X 23CM X 28CM
+   PO: P0726-485843-003 | GW: 3.91 KGS | NW: 3.36 KGS | DIM: 46CM X 23CM X 28CM
+   CODE: 271-485843(64-34) | PCS: 12 PCS | PROD: W's HEATTECH U | M3: 0.030
+   CODE: 271-485843(64-34) | PCS: 12 PCS | PROD: W's HEATTECH U | M3: 0.030
+   Sales Manager | Sales | QC | End User
+Saved generated_asort_preview.png (2481x1754)
+
+=== ASORT TIF: 2310048-DPS-454X224X268MM-MAY SAKURAI-TAKE.tif ===
+Size: (8180, 2324)
+Mode: CMYK
+DPI: (150.0, 150.0)

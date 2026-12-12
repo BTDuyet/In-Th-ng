@@ -1,0 +1,1538 @@
+[
+  {
+    "bbox": [
+      767.9,
+      764.5,
+      943.7,
+      899.2
+    ],
+    "text": "474",
+    "size": 100.0,
+    "color": "0x231f20",
+    "font": "VNI-Helve"
+  },
+  {
+    "bbox": [
+      115.5,
+      764.5,
+      232.7,
+      899.2
+    ],
+    "text": "32",
+    "size": 100.0,
+    "color": "0x231f20",
+    "font": "VNI-Helve"
+  },
+  {
+    "bbox": [
+      2103.7,
+      764.5,
+      2279.5,
+      899.2
+    ],
+    "text": "454",
+    "size": 100.0,
+    "color": "0x231f20",
+    "font": "VNI-Helve"
+  },
+  {
+    "bbox": [
+      3486.4,
+      764.5,
+      3662.2,
+      899.2
+    ],
+    "text": "474",
+    "size": 100.0,
+    "color": "0x231f20",
+    "font": "VNI-Helve"
+  },
+  {
+    "bbox": [
+      4811.0,
+      764.5,
+      4986.8,
+      899.2
+    ],
+    "text": "451",
+    "size": 100.0,
+    "color": "0x231f20",
+    "font": "VNI-Helve"
+  },
+  {
+    "bbox": [
+      5519.0,
+      1192.5,
+      5694.8,
+      1327.2
+    ],
+    "text": "229",
+    "size": 100.0,
+    "color": "0x231f20",
+    "font": "VNI-Helve"
+  },
+  {
+    "bbox": [
+      5519.0,
+      1884.5,
+      5694.8,
+      2019.2
+    ],
+    "text": "268",
+    "size": 100.0,
+    "color": "0x231f20",
+    "font": "VNI-Helve"
+  },
+  {
+    "bbox": [
+      5519.0,
+      2536.5,
+      5694.8,
+      2671.2
+    ],
+    "text": "229",
+    "size": 100.0,
+    "color": "0x231f20",
+    "font": "VNI-Helve"
+  },
+  {
+    "bbox": [
+      77.2,
+      528.5,
+      510.4,
+      683.0
+    ],
+    "text": "2310104",
+    "size": 112.3,
+    "color": "0x231f20",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      160.9,
+      368.1,
+      426.9,
+      522.6
+    ],
+    "text": "ITEM",
+    "size": 112.3,
+    "color": "0x231f20",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      201.0,
+      207.1,
+      386.7,
+      361.6
+    ],
+    "text": "231",
+    "size": 112.3,
+    "color": "0x231f20",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      71.7,
+      47.1,
+      516.1,
+      201.7
+    ],
+    "text": "CUSTOMER",
+    "size": 93.9,
+    "color": "0x231f20",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      1890.6,
+      528.5,
+      2276.0,
+      683.0
+    ],
+    "text": "COLOR   4",
+    "size": 93.9,
+    "color": "0x231f20",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      1890.6,
+      368.1,
+      2276.0,
+      522.6
+    ],
+    "text": "COLOR   3",
+    "size": 93.9,
+    "color": "0x231f20",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      1890.6,
+      207.7,
+      2276.0,
+      362.2
+    ],
+    "text": "COLOR   2",
+    "size": 93.9,
+    "color": "0x231f20",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      1890.6,
+      47.2,
+      2276.0,
+      201.8
+    ],
+    "text": "COLOR   1",
+    "size": 93.9,
+    "color": "0x231f20",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      580.9,
+      46.0,
+      1801.1,
+      205.3
+    ],
+    "text": "SAKURAI HOẰNG HOÁ",
+    "size": 115.7,
+    "color": "0x231f20",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      614.3,
+      366.9,
+      1803.3,
+      526.2
+    ],
+    "text": "UNIQLO(0726-485843-003)-002",
+    "size": 98.2,
+    "color": "0x231f20",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      2580.5,
+      207.6,
+      3013.6,
+      362.1
+    ],
+    "text": "BLA-025",
+    "size": 112.3,
+    "color": "0x231f20",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      2580.5,
+      47.2,
+      3013.6,
+      201.7
+    ],
+    "text": "BLA-025",
+    "size": 112.3,
+    "color": "0x231f20",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      3434.0,
+      47.1,
+      3864.0,
+      201.7
+    ],
+    "text": "PLATE NO.",
+    "size": 97.2,
+    "color": "0x231f20",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      4109.0,
+      64.5,
+      4418.5,
+      177.8
+    ],
+    "text": "QUANTITY",
+    "size": 71.3,
+    "color": "0x231f20",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      5042.1,
+      64.5,
+      5200.8,
+      177.8
+    ],
+    "text": "DATE",
+    "size": 71.3,
+    "color": "0x231f20",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      5278.0,
+      54.5,
+      5723.6,
+      178.1
+    ],
+    "text": "21.07.2026",
+    "size": 89.8,
+    "color": "0x231f20",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      4141.6,
+      323.6,
+      4400.2,
+      436.9
+    ],
+    "text": "SPECIAL",
+    "size": 71.3,
+    "color": "0x231f20",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      4120.1,
+      399.1,
+      4419.4,
+      512.4
+    ],
+    "text": "MENTION.",
+    "size": 71.3,
+    "color": "0x231f20",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      3269.9,
+      355.3,
+      4027.8,
+      526.1
+    ],
+    "text": "A-11386C-S52-Y95",
+    "size": 104.2,
+    "color": "0x231f20",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      4544.1,
+      43.6,
+      4941.5,
+      169.8
+    ],
+    "text": "419 PCS",
+    "size": 93.8,
+    "color": "0xec008c",
+    "font": "VNI-Helve"
+  },
+  {
+    "bbox": [
+      1565.7,
+      1742.2,
+      1660.2,
+      1858.3
+    ],
+    "text": "25",
+    "size": 85.0,
+    "color": "0xec008c",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      1430.4,
+      1503.4,
+      1525.0,
+      1619.4
+    ],
+    "text": "30",
+    "size": 85.0,
+    "color": "0xec008c",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      2852.6,
+      1636.5,
+      2947.2,
+      1752.5
+    ],
+    "text": "25",
+    "size": 85.0,
+    "color": "0xec008c",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      2717.4,
+      1503.4,
+      2811.9,
+      1619.4
+    ],
+    "text": "30",
+    "size": 85.0,
+    "color": "0xec008c",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      4196.2,
+      1742.2,
+      4290.8,
+      1858.3
+    ],
+    "text": "25",
+    "size": 85.0,
+    "color": "0xec008c",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      4061.0,
+      1503.4,
+      4155.5,
+      1619.4
+    ],
+    "text": "30",
+    "size": 85.0,
+    "color": "0xec008c",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      5483.1,
+      1636.5,
+      5577.7,
+      1752.5
+    ],
+    "text": "22",
+    "size": 85.0,
+    "color": "0xec008c",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      5347.9,
+      1503.4,
+      5442.5,
+      1619.4
+    ],
+    "text": "30",
+    "size": 85.0,
+    "color": "0xec008c",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      2076.8,
+      1249.0,
+      2321.3,
+      1301.3
+    ],
+    "text": "FR  07276F026F",
+    "size": 43.5,
+    "color": "0x0",
+    "font": "VNI-Commerce-Condensed-B"
+  },
+  {
+    "bbox": [
+      2249.1,
+      3051.8,
+      3574.1,
+      3335.2
+    ],
+    "text": "FR  07276F026F",
+    "size": 235.5,
+    "color": "0x0",
+    "font": "VNI-Commerce-Condensed-B"
+  },
+  {
+    "bbox": [
+      5317.8,
+      2097.8,
+      5435.0,
+      2232.5
+    ],
+    "text": "77",
+    "size": 100.0,
+    "color": "0xec008c",
+    "font": "VNI-Helve"
+  },
+  {
+    "bbox": [
+      745.7,
+      1253.2,
+      887.5,
+      1369.3
+    ],
+    "text": "326",
+    "size": 85.0,
+    "color": "0xec008c",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      1155.3,
+      1239.2,
+      1297.1,
+      1355.3
+    ],
+    "text": "259",
+    "size": 85.0,
+    "color": "0xec008c",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      2128.1,
+      1045.1,
+      2270.0,
+      1161.1
+    ],
+    "text": "108",
+    "size": 85.0,
+    "color": "0xec008c",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      5198.2,
+      4361.2,
+      5279.5,
+      4434.7
+    ],
+    "text": "QC",
+    "size": 54.0,
+    "color": "0x221f1f",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      4118.4,
+      4361.2,
+      4335.1,
+      4434.7
+    ],
+    "text": "Designer",
+    "size": 54.0,
+    "color": "0x221f1f",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      3490.9,
+      4361.2,
+      3602.3,
+      4434.7
+    ],
+    "text": "QC1",
+    "size": 54.0,
+    "color": "0x221f1f",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      3066.2,
+      4471.2,
+      3346.1,
+      4544.8
+    ],
+    "text": "XÁC NHẬN",
+    "size": 54.0,
+    "color": "0x221f1f",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      3101.2,
+      4634.8,
+      3291.9,
+      4708.4
+    ],
+    "text": "CHỮ KÍ",
+    "size": 54.0,
+    "color": "0x221f1f",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      3825.7,
+      4361.2,
+      3937.1,
+      4434.7
+    ],
+    "text": "QC2",
+    "size": 54.0,
+    "color": "0x221f1f",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      4893.0,
+      4255.1,
+      5449.8,
+      4328.6
+    ],
+    "text": "Customer Confirmation",
+    "size": 54.0,
+    "color": "0x221f1f",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      4428.1,
+      4361.2,
+      4709.3,
+      4434.7
+    ],
+    "text": "Sales Manager",
+    "size": 47.5,
+    "color": "0x221f1f",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      4835.1,
+      4361.2,
+      4970.6,
+      4434.7
+    ],
+    "text": "Sales",
+    "size": 54.0,
+    "color": "0x221f1f",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      5472.8,
+      4361.2,
+      5698.6,
+      4434.7
+    ],
+    "text": "End User",
+    "size": 54.0,
+    "color": "0x221f1f",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      5527.7,
+      4529.0,
+      5618.3,
+      4597.4
+    ],
+    "text": "FFG",
+    "size": 47.6,
+    "color": "0x221f1f",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      5527.7,
+      4583.2,
+      5618.3,
+      4651.6
+    ],
+    "text": "97%",
+    "size": 47.6,
+    "color": "0x221f1f",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      5527.7,
+      4637.4,
+      5678.7,
+      4705.8
+    ],
+    "text": "935mm",
+    "size": 47.6,
+    "color": "0x221f1f",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      1191.0,
+      4236.2,
+      1892.9,
+      4338.1
+    ],
+    "text": "NEW PLATE (Bản in mới)",
+    "size": 66.9,
+    "color": "0x221f1f",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      314.2,
+      4341.8,
+      487.3,
+      4449.5
+    ],
+    "text": "Mặt 1",
+    "size": 73.9,
+    "color": "0x231f20",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      1094.6,
+      4341.8,
+      1267.8,
+      4449.5
+    ],
+    "text": "Mặt 2",
+    "size": 73.9,
+    "color": "0x231f20",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      1858.2,
+      4341.8,
+      2031.3,
+      4449.5
+    ],
+    "text": "Mặt 3",
+    "size": 73.9,
+    "color": "0x231f20",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      2590.9,
+      4341.8,
+      2764.0,
+      4449.5
+    ],
+    "text": "Mặt 4",
+    "size": 73.9,
+    "color": "0x231f20",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      4121.2,
+      4528.7,
+      4322.4,
+      4619.9
+    ],
+    "text": "T.ANH",
+    "size": 66.9,
+    "color": "0x221f1f",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      3334.5,
+      4253.9,
+      4027.5,
+      4334.8
+    ],
+    "text": "TAKEUCHI HI-PACK",
+    "size": 70.1,
+    "color": "0x221f1f",
+    "font": "Arial-BoldMT"
+  },
+  {
+    "bbox": [
+      4723.9,
+      330.1,
+      5513.0,
+      434.9
+    ],
+    "text": "Nội dung chính bản (A)",
+    "size": 76.7,
+    "color": "0x0",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      4801.0,
+      422.2,
+      5435.9,
+      527.0
+    ],
+    "text": "căn giữa trên dưới",
+    "size": 76.7,
+    "color": "0x0",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      1332.9,
+      1675.8,
+      1484.7,
+      1728.7
+    ],
+    "text": "8465/FR",
+    "size": 38.7,
+    "color": "0x0",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      2563.9,
+      3350.9,
+      3156.6,
+      3557.3
+    ],
+    "text": "8465/FR",
+    "size": 151.2,
+    "color": "0x0",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      2651.3,
+      1675.8,
+      2772.7,
+      1728.7
+    ],
+    "text": "8465/FR",
+    "size": 34.6,
+    "color": "0x0",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      3447.2,
+      3504.8,
+      3935.2,
+      3717.3
+    ],
+    "text": "8465/FR",
+    "size": 139.2,
+    "color": "0x0",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      5281.9,
+      1675.8,
+      5403.3,
+      1728.7
+    ],
+    "text": "8465/FR",
+    "size": 34.6,
+    "color": "0x0",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      3961.8,
+      1675.8,
+      4113.6,
+      1728.7
+    ],
+    "text": "8465/FR",
+    "size": 38.7,
+    "color": "0x0",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      2137.4,
+      1387.8,
+      2279.4,
+      1503.9
+    ],
+    "text": "206",
+    "size": 85.1,
+    "color": "0xec008c",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      619.5,
+      1869.4,
+      1000.7,
+      1916.2
+    ],
+    "text": "PO NO. P0726-485843-003",
+    "size": 39.5,
+    "color": "0x0",
+    "font": "VNI-Commerce-Condensed-B"
+  },
+  {
+    "bbox": [
+      846.6,
+      1915.0,
+      969.1,
+      1961.8
+    ],
+    "text": "7.56 KGS",
+    "size": 39.2,
+    "color": "0x0",
+    "font": "VNI-Commerce-Condensed-B"
+  },
+  {
+    "bbox": [
+      846.6,
+      1961.3,
+      969.1,
+      2008.2
+    ],
+    "text": "6.41 KGS",
+    "size": 39.2,
+    "color": "0x0",
+    "font": "VNI-Commerce-Condensed-B"
+  },
+  {
+    "bbox": [
+      847.8,
+      2007.7,
+      1149.4,
+      2054.6
+    ],
+    "text": "48CM X 46CM X 28CM",
+    "size": 39.2,
+    "color": "0x0",
+    "font": "VNI-Commerce-Condensed-B"
+  },
+  {
+    "bbox": [
+      2291.0,
+      1863.8,
+      2616.3,
+      1915.7
+    ],
+    "text": "271-485843(64-34)",
+    "size": 38.0,
+    "color": "0x0",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      2464.3,
+      1924.5,
+      2616.3,
+      1976.3
+    ],
+    "text": "-002-000",
+    "size": 38.0,
+    "color": "0x0",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      2485.4,
+      1981.7,
+      2616.4,
+      2033.5
+    ],
+    "text": "24 PCS",
+    "size": 38.0,
+    "color": "0x0",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      1824.2,
+      2042.1,
+      2616.4,
+      2094.0
+    ],
+    "text": "W's HEATTECH Ultra Warm crew neck T-shirt/L",
+    "size": 37.5,
+    "color": "0x0",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      1625.5,
+      2049.8,
+      1763.4,
+      2089.3
+    ],
+    "text": "0.062 M3   C",
+    "size": 32.0,
+    "color": "0x0",
+    "font": "VNI-Commerce-Condensed-B"
+  },
+  {
+    "bbox": [
+      3250.1,
+      1869.4,
+      3631.2,
+      1916.2
+    ],
+    "text": "PO NO. P0726-485843-003",
+    "size": 39.5,
+    "color": "0x0",
+    "font": "VNI-Commerce-Condensed-B"
+  },
+  {
+    "bbox": [
+      3477.2,
+      1915.0,
+      3599.7,
+      1961.8
+    ],
+    "text": "7.56 KGS",
+    "size": 39.2,
+    "color": "0x0",
+    "font": "VNI-Commerce-Condensed-B"
+  },
+  {
+    "bbox": [
+      3477.2,
+      1961.3,
+      3599.7,
+      2008.2
+    ],
+    "text": "6.41 KGS",
+    "size": 39.2,
+    "color": "0x0",
+    "font": "VNI-Commerce-Condensed-B"
+  },
+  {
+    "bbox": [
+      3478.4,
+      2007.7,
+      3780.0,
+      2054.6
+    ],
+    "text": "48CM X 46CM X 28CM",
+    "size": 39.2,
+    "color": "0x0",
+    "font": "VNI-Commerce-Condensed-B"
+  },
+  {
+    "bbox": [
+      4921.6,
+      1863.8,
+      5246.8,
+      1915.7
+    ],
+    "text": "271-485843(64-34)",
+    "size": 38.0,
+    "color": "0x0",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      5094.8,
+      1924.5,
+      5246.9,
+      1976.3
+    ],
+    "text": "-002-000",
+    "size": 38.0,
+    "color": "0x0",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      5116.0,
+      1981.7,
+      5246.9,
+      2033.5
+    ],
+    "text": "24 PCS",
+    "size": 38.0,
+    "color": "0x0",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      4454.7,
+      2042.1,
+      5246.9,
+      2094.0
+    ],
+    "text": "W's HEATTECH Ultra Warm crew neck T-shirt/L",
+    "size": 37.5,
+    "color": "0x0",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      4256.0,
+      2049.8,
+      4393.9,
+      2089.3
+    ],
+    "text": "0.062 M3   C",
+    "size": 32.0,
+    "color": "0x0",
+    "font": "VNI-Commerce-Condensed-B"
+  },
+  {
+    "bbox": [
+      3071.9,
+      1141.9,
+      3424.6,
+      1394.3
+    ],
+    "text": "S52",
+    "size": 187.4,
+    "color": "0xec008c",
+    "font": "VNI-Helve"
+  },
+  {
+    "bbox": [
+      459.2,
+      2359.2,
+      601.0,
+      2475.3
+    ],
+    "text": "325",
+    "size": 85.0,
+    "color": "0xec008c",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      1793.4,
+      2420.3,
+      1935.3,
+      2536.4
+    ],
+    "text": "325",
+    "size": 85.0,
+    "color": "0xec008c",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      296.5,
+      1864.7,
+      438.4,
+      1980.8
+    ],
+    "text": "176",
+    "size": 85.0,
+    "color": "0xec008c",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      1454.2,
+      2009.0,
+      1548.9,
+      2125.1
+    ],
+    "text": "25",
+    "size": 85.1,
+    "color": "0xec008c",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      2694.3,
+      2005.3,
+      2788.9,
+      2121.4
+    ],
+    "text": "80",
+    "size": 85.0,
+    "color": "0xec008c",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      3111.6,
+      2577.8,
+      3347.7,
+      2746.8
+    ],
+    "text": "Y95",
+    "size": 125.4,
+    "color": "0xa650",
+    "font": "VNI-Helve"
+  },
+  {
+    "bbox": [
+      722.9,
+      2515.8,
+      1461.2,
+      2637.6
+    ],
+    "text": "Dung chung Y95,",
+    "size": 90.5,
+    "color": "0xec008c",
+    "font": "VNI-Helve"
+  },
+  {
+    "bbox": [
+      810.1,
+      2624.3,
+      1374.0,
+      2746.2
+    ],
+    "text": "Y96,Y97,Y98",
+    "size": 90.5,
+    "color": "0xec008c",
+    "font": "VNI-Helve"
+  },
+  {
+    "bbox": [
+      5306.0,
+      1915.5,
+      5398.0,
+      2031.6
+    ],
+    "text": "75",
+    "size": 83.9,
+    "color": "0xec008c",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      3101.1,
+      1917.8,
+      3193.1,
+      2033.9
+    ],
+    "text": "75",
+    "size": 83.9,
+    "color": "0xec008c",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      34.9,
+      3065.5,
+      1591.6,
+      3256.9
+    ],
+    "text": "PO NO. P0726-485843-003",
+    "size": 161.5,
+    "color": "0x0",
+    "font": "VNI-Commerce-Condensed-B"
+  },
+  {
+    "bbox": [
+      962.5,
+      3251.7,
+      1462.8,
+      3443.1
+    ],
+    "text": "7.56 KGS",
+    "size": 160.1,
+    "color": "0x0",
+    "font": "VNI-Commerce-Condensed-B"
+  },
+  {
+    "bbox": [
+      962.5,
+      3441.2,
+      1462.8,
+      3632.6
+    ],
+    "text": "6.41 KGS",
+    "size": 160.1,
+    "color": "0x0",
+    "font": "VNI-Commerce-Condensed-B"
+  },
+  {
+    "bbox": [
+      967.3,
+      3630.7,
+      2199.1,
+      3822.1
+    ],
+    "text": "48CM X 46CM X 28CM",
+    "size": 160.1,
+    "color": "0x0",
+    "font": "VNI-Commerce-Condensed-B"
+  },
+  {
+    "bbox": [
+      4440.3,
+      3280.8,
+      5746.7,
+      3489.2
+    ],
+    "text": "271-485843(64-34)",
+    "size": 152.6,
+    "color": "0x0",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      5136.1,
+      3524.4,
+      5746.9,
+      3732.7
+    ],
+    "text": "-002-000",
+    "size": 152.6,
+    "color": "0x0",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      5221.1,
+      3754.1,
+      5747.0,
+      3962.4
+    ],
+    "text": "24 PCS",
+    "size": 152.6,
+    "color": "0x0",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      2565.4,
+      3996.9,
+      5747.1,
+      4205.2
+    ],
+    "text": "W's HEATTECH Ultra Warm crew neck T-shirt/L",
+    "size": 150.8,
+    "color": "0x0",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      1767.4,
+      4027.8,
+      2321.2,
+      4186.2
+    ],
+    "text": "0.062 M3   C",
+    "size": 128.5,
+    "color": "0x0",
+    "font": "VNI-Commerce-Condensed-B"
+  },
+  {
+    "bbox": [
+      71.7,
+      4550.7,
+      452.8,
+      4597.5
+    ],
+    "text": "PO NO. P0726-485843-003",
+    "size": 39.5,
+    "color": "0x0",
+    "font": "VNI-Commerce-Condensed-B"
+  },
+  {
+    "bbox": [
+      298.8,
+      4596.3,
+      421.3,
+      4643.1
+    ],
+    "text": "7.56 KGS",
+    "size": 39.2,
+    "color": "0x0",
+    "font": "VNI-Commerce-Condensed-B"
+  },
+  {
+    "bbox": [
+      298.8,
+      4642.7,
+      421.3,
+      4689.5
+    ],
+    "text": "6.41 KGS",
+    "size": 39.2,
+    "color": "0x0",
+    "font": "VNI-Commerce-Condensed-B"
+  },
+  {
+    "bbox": [
+      300.0,
+      4689.1,
+      601.6,
+      4735.9
+    ],
+    "text": "48CM X 46CM X 28CM",
+    "size": 39.2,
+    "color": "0x0",
+    "font": "VNI-Commerce-Condensed-B"
+  },
+  {
+    "bbox": [
+      1565.7,
+      4550.7,
+      1946.8,
+      4597.5
+    ],
+    "text": "PO NO. P0726-485843-003",
+    "size": 39.5,
+    "color": "0x0",
+    "font": "VNI-Commerce-Condensed-B"
+  },
+  {
+    "bbox": [
+      1792.8,
+      4596.3,
+      1915.3,
+      4643.1
+    ],
+    "text": "7.56 KGS",
+    "size": 39.2,
+    "color": "0x0",
+    "font": "VNI-Commerce-Condensed-B"
+  },
+  {
+    "bbox": [
+      1792.8,
+      4642.7,
+      1915.3,
+      4689.5
+    ],
+    "text": "6.41 KGS",
+    "size": 39.2,
+    "color": "0x0",
+    "font": "VNI-Commerce-Condensed-B"
+  },
+  {
+    "bbox": [
+      1793.9,
+      4689.1,
+      2095.5,
+      4735.9
+    ],
+    "text": "48CM X 46CM X 28CM",
+    "size": 39.2,
+    "color": "0x0",
+    "font": "VNI-Commerce-Condensed-B"
+  },
+  {
+    "bbox": [
+      1301.6,
+      4649.9,
+      1536.6,
+      4687.4
+    ],
+    "text": "271-485843(64-34)",
+    "size": 27.5,
+    "color": "0x0",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      964.3,
+      4694.0,
+      1536.7,
+      4731.4
+    ],
+    "text": "W's HEATTECH Ultra Warm crew neck T-shirt/L",
+    "size": 27.1,
+    "color": "0x0",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      820.7,
+      4699.5,
+      920.3,
+      4728.0
+    ],
+    "text": "0.062 M3   C",
+    "size": 23.1,
+    "color": "0x0",
+    "font": "VNI-Commerce-Condensed-B"
+  },
+  {
+    "bbox": [
+      2797.4,
+      4649.9,
+      3032.4,
+      4687.4
+    ],
+    "text": "271-485843(64-34)",
+    "size": 27.5,
+    "color": "0x0",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      2460.1,
+      4694.0,
+      3032.5,
+      4731.4
+    ],
+    "text": "W's HEATTECH Ultra Warm crew neck T-shirt/L",
+    "size": 27.1,
+    "color": "0x0",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      2316.5,
+      4699.5,
+      2416.1,
+      4728.0
+    ],
+    "text": "0.062 M3   C",
+    "size": 23.1,
+    "color": "0x0",
+    "font": "VNI-Commerce-Condensed-B"
+  },
+  {
+    "bbox": [
+      813.1,
+      4460.8,
+      1057.6,
+      4513.1
+    ],
+    "text": "FR  07276F026F",
+    "size": 43.5,
+    "color": "0x0",
+    "font": "VNI-Commerce-Condensed-B"
+  },
+  {
+    "bbox": [
+      598.0,
+      4461.2,
+      749.8,
+      4514.1
+    ],
+    "text": "8465/FR",
+    "size": 38.7,
+    "color": "0x0",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      2112.7,
+      4457.9,
+      2264.4,
+      4510.8
+    ],
+    "text": "8465/FR",
+    "size": 38.7,
+    "color": "0x0",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      1415.3,
+      4462.7,
+      1536.7,
+      4515.6
+    ],
+    "text": "8465/FR",
+    "size": 34.6,
+    "color": "0x0",
+    "font": "ArialMT"
+  },
+  {
+    "bbox": [
+      2867.2,
+      4479.6,
+      2988.6,
+      4532.4
+    ],
+    "text": "8465/FR",
+    "size": 34.6,
+    "color": "0x0",
+    "font": "ArialMT"
+  }
+]
